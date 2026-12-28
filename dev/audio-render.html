@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slugger Sloth: sound bench</title>
+  <style>
+    body { font: 16px system-ui, sans-serif; margin: 24px; background: #1d2b4f; color: #ffe3b0; }
+    #sounds { display: flex; flex-wrap: wrap; gap: 8px; }
+    button { font: inherit; padding: 10px 14px; border-radius: 10px; border: 0; background: #ff7a4d; color: #1d2b4f; }
+  </style>
+</head>
+<body>
+  <h1>Sound bench</h1>
+  <p>Each button plays one sound through the game's real audio code. Measurements: <code>node dev/audio-render.mjs</code>.</p>
+  <div id="sounds"></div>
+  <script type="module" src="./audio-render.ts"></script>
+</body>
+</html>

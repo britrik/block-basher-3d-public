@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How Slugger Sloth was made</title>
+<meta name="description" content="A 3D browser game, directed by kids and built overnight by a crew of AI agents. Watch it with the sound on.">
+<meta property="og:title" content="How Slugger Sloth was made">
+<meta property="og:description" content="A 3D browser game, directed by kids and built overnight by a crew of AI agents.">
+<meta property="og:image" content="https://sloth.vibingfun.com/making-of/img/dragon.jpg">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="show.css">
+</head>
+<body>
+<main>
+  <iframe id="deck" title="How Slugger Sloth was made: the deck" allow="fullscreen" allowfullscreen></iframe>
+  <button id="start" type="button">
+    <span class="kicker">Slugger Sloth: the making of</span>
+    <span class="big">Press play</span>
+    <span class="small">Starts the deck and the music. Sound on.</span>
+  </button>
+</main>
+<footer>
+  <button id="music" type="button" aria-pressed="false">Play music</button>
+  <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Position in the track">
+  <input id="volume" type="range" min="0" max="100" value="60" aria-label="Volume">
+  <a href="../">Play the game</a>
+</footer>
+<audio id="track" src="soar.mp3" preload="metadata" loop></audio>
+<script src="show.js"></script>
+</body>
+</html>
